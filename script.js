@@ -114,7 +114,7 @@ document.addEventListener("DOMContentLoaded", () => {
     */
 
     const fechaEvento = new Date(
-        "2026-12-17T10:30:00-06:00"
+        "2026-12-15T10:30:00-06:00"
     ).getTime();
 
 
